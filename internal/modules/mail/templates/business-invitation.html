@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Business Invitation</title>
+  </head>
+  <body>
+    <div>
+      <h2>Hello {{if .FirstName}}{{.FirstName}}{{else}}there{{end}},</h2>
+
+      <p>
+        You have been invited to join
+        <strong>{{.BusinessName}}</strong>
+        as a <strong>{{.Role}}</strong>.
+      </p>
+
+      <p>
+        Sign in or create an account using this email address:
+        <strong>{{.To}}</strong>
+      </p>
+
+      <p>
+        Your invitation token is:
+        <strong>{{.Token}}</strong>
+      </p>
+
+      <p>This invitation expires after 72 hours.</p>
+
+      <p>
+        If you were not expecting this invitation, you can ignore this email.
+      </p>
+
+      <p>{{.AppName}}</p>
+    </div>
+  </body>
+</html>
